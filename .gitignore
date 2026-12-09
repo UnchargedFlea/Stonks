@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+runner_token.txt
+connector_token.txt
+
+# Local Stonks runtime data / exports
+paper_account.json
+paper_account*.json
+*_research.csv
+*_export.csv
+*.log
+Test_Results/
+Backups/
+Releases/
+Development/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
